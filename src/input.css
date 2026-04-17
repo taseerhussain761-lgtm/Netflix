@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@theme {
+  /* This defines your custom color for v4 */
+  --color-netflix-gray: #2d2d2d;
+  --color-netflix-gray-hover: #414141;
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+}
+
+
+
+
+
+
+
+
+
